@@ -39,7 +39,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [My Solution](https://www.frontendmentor.io/solutions/todo-app-challenges-solution-W-1Wu-Wtv)
-- Live Site URL: [https://ardhysatrio.me/todo-app](https://ardhysatrio.me/todo-app)
+- Live Site URL: [https://kadabengarann.github.io/todo-app/](https://kadabengarann.github.io/todo-app/)
 
 ## My process
 
@@ -65,7 +65,7 @@ Use this section to outline areas that you want to continue focusing on in futur
 
 ## Author
 
-- Website - [Ardhy Satrio](https://ardhysatrio.me)
+- Website - [Ardhy Satrio](https://ardhysatrio.com)
 - Frontend Mentor - [@kadabengarann](https://www.frontendmentor.io/profile/kadabengarann)
 - Twitter - [@kadabengarannn](https://twitter.com/kadabengarannn)
 
